@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kenwell Insurance Agency - Powered by Kenwell ERP</title>
+  <meta name="description" content="Kenwell Insurance Agency delivers seamless policy administration, automated claims, and direct agent tracking. Powered by our proprietary ERP, integrating with Jubilee, Madison, Old Mutual, and CIC. Sign up for free today!">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- SVG Gradient Definitions -->
+  <svg style="width:0; height:0; position:absolute;" aria-hidden="true">
+    <defs>
+      <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#3b82f6" />
+        <stop offset="100%" stop-color="#06b6d4" />
+      </linearGradient>
+      <linearGradient id="jubilee-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#dc2626" />
+        <stop offset="100%" stop-color="#991b1b" />
+      </linearGradient>
+      <linearGradient id="madison-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#2563eb" />
+        <stop offset="100%" stop-color="#1d4ed8" />
+      </linearGradient>
+      <linearGradient id="mutual-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#059669" />
+        <stop offset="100%" stop-color="#047857" />
+      </linearGradient>
+      <linearGradient id="cic-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#7c3aed" />
+        <stop offset="100%" stop-color="#6d28d9" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- ==========================================
+       HEADER / NAVBAR
+       ========================================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          <path d="M12 8v8"/>
+          <path d="M8 12h8"/>
+        </svg>
+        <span>Kenwell</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#erp">ERP Features</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#signup" class="btn btn-secondary">Sign In</a>
+        <a href="#signup" class="btn btn-accent">Sign Up Free</a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+        &#9776;
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="section container hero" id="home">
+    <div class="hero-content reveal">
+      <span class="badge badge-primary">Proprietary Enterprise Tech</span>
+      <h1>The Next-Gen Insurance Agency, Powered by Kenwell ERP</h1>
+      <p class="hero-subtitle">
+        We bridge the gap between underwriters and agents. Seamlessly manage policies, track performance, process claims, and settle commissions in one real-time workspace.
+      </p>
+      <div class="hero-ctas">
+        <a href="#signup" class="btn btn-primary">Get Started for Free</a>
+        <a href="#erp" class="btn btn-secondary">
+          Explore ERP
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+      <div class="hero-trust">
+        <span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          No Credit Card Required
+        </span>
+        <span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Instant Setup
+        </span>
+        <span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          100% Free Tier Available
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PARTNER UNDERWRITERS SECTION
+       ========================================== -->
+  <section class="partners">
+    <div class="partners-title">Integrated Directly with Leading Underwriters</div>
+    <div class="partners-slider">
+      <!-- Track 1 -->
+      <div class="partners-track">
+        <!-- Jubilee -->
+        <div class="partner-logo">
+          <svg class="partner-logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" fill="url(#jubilee-grad)" stroke="none"/>
+            <path d="M2 17l10 5 10-5" />
+            <path d="M2 12l10 5 10-5" />
+          </svg>
+          <span class="partner-name">Jubilee</span>
+        </div>
+        <!-- Madison -->
+        <div class="partner-logo">
+          <svg class="partner-logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18M3 10h18M5 21V10M19 21V10M9 21V14M15 21V14M12 5L3 10h18L12 5z" fill="url(#madison-grad)" stroke="none"/>
+            <path d="M3 21h18M3 10h18M5 21V10M19 21V10M9 21V14M15 21V14" />
+          </svg>
+          <span class="partner-name">Madison</span>
+        </div>
+        <!-- Old Mutual -->
+        <div class="partner-logo">
+          <svg class="partner-logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" fill="url(#mutual-grad)" stroke="none"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            <path d="M2 12h20" />
+          </svg>
+          <span class="partner-name">Old Mutual</span>
+        </div>
+        <!-- CIC -->
+        <div class="partner-logo">
+          <svg class="partner-logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" fill="url(#cic-grad)" stroke="none"/>
+            <path d="M12 6v12M6 12h12" />
+          </svg>
+          <span class="partner-name">CIC Insurance</span>
+        </div>
+        <!-- Repeat for continuous scroll -->
+        <div class="partner-logo">
+          <svg class="partner-logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" fill="url(#jubilee-grad)" stroke="none"/>
+            <path d="M2 17l10 5 10-5" />
+            <path d="M2 12l10 5 10-5" />
+          </svg>
+          <span class="partner-name">Jubilee</span>
+        </div>
+        <div class="partner-logo">
+          <svg class="partner-logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18M3 10h18M5 21V10M19 21V10M9 21V14M15 21V14M12 5L3 10h18L12 5z" fill="url(#madison-grad)" stroke="none"/>
+            <path d="M3 21h18M3 10h18M5 21V10M19 21V10M9 21V14M15 21V14" />
+          </svg>
+          <span class="partner-name">Madison</span>
+        </div>
+        <div class="partner-logo">
+          <svg class="partner-logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" fill="url(#mutual-grad)" stroke="none"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            <path d="M2 12h20" />
+          </svg>
+          <span class="partner-name">Old Mutual</span>
+        </div>
+        <div class="partner-logo">
+          <svg class="partner-logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" fill="url(#cic-grad)" stroke="none"/>
+            <path d="M12 6v12M6 12h12" />
+          </svg>
+          <span class="partner-name">CIC Insurance</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ERP INTERACTIVE SHOWCASE SECTION
+       ========================================== -->
+  <section class="section erp-demo" id="erp">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="badge badge-primary">Inside the Platform</span>
+        <h2>Explore the Proprietary Kenwell ERP</h2>
+        <p>A unified insurance engine built to accelerate your agency workflows, integrate multiple carriers, and manage clients in real-time.</p>
+      </div>
+
+      <!-- Demo Navigation Tabs -->
+      <div class="demo-tabs-container reveal reveal-delay-1">
+        <button class="demo-tab active" data-tab="agents">Agent Dashboard</button>
+        <button class="demo-tab" data-tab="crm">Customer CRM</button>
+        <button class="demo-tab" data-tab="policies">Policy Administration</button>
+        <button class="demo-tab" data-tab="claims">Claims & Billing</button>
+      </div>
+
+      <!-- Interactive Tab Showcase -->
+      <div class="demo-showcase reveal reveal-delay-2">
+        <!-- Dashboard Live Viewport (Left) -->
+        <div class="demo-viewport">
+          <div class="demo-viewport-dots">
+            <div class="demo-viewport-dot"></div>
+            <div class="demo-viewport-dot"></div>
+            <div class="demo-viewport-dot"></div>
+          </div>
+          <div class="demo-screen">
+            <img src="assets/desktop1.png" alt="Kenwell ERP Agent Performance View" class="demo-screenshot active" id="img-agents">
+            <img src="assets/desktop2.png" alt="Kenwell ERP Customer CRM View" class="demo-screenshot" id="img-crm">
+            <img src="assets/desktop3.png" alt="Kenwell ERP Policy Administration View" class="demo-screenshot" id="img-policies">
+            <img src="assets/desktop4.png" alt="Kenwell ERP Claims & Billing View" class="demo-screenshot" id="img-claims">
+          </div>
+        </div>
+
+        <!-- Dashboard Bullet Points & Text (Right) -->
+        <div class="demo-details">
+          
+          <!-- Tab 1: Agent Dashboard -->
+          <div class="demo-content-block active" id="content-agents">
+            <h3>Agent Management</h3>
+            <p>Empower your agents with transparent, live performance statistics and instant commission calculations.</p>
+            <div class="demo-features-list">
+              <div class="demo-feature-item">
+                <div class="demo-feature-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path><path d="M21 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"></path><circle cx="9" cy="7" r="4"></circle><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path></svg>
+                </div>
+                <div class="demo-feature-text">
+                  <h4>Licensing & Profile Registry</h4>
+                  <p>Store agent certificates, national ID registries, and contact logs in an audit-ready format.</p>
+                </div>
+              </div>
+              <div class="demo-feature-item">
+                <div class="demo-feature-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                </div>
+                <div class="demo-feature-text">
+                  <h4>Automated Commissions</h4>
+                  <p>Calculate dynamic commission splittings on policies instantly based on custom carrier tiers.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Customer CRM -->
+          <div class="demo-content-block" id="content-crm">
+            <h3>Customer CRM</h3>
+            <p>Maintain rich, high-resolution relationships with prospects and long-term policyholders.</p>
+            <div class="demo-features-list">
+              <div class="demo-feature-item accent">
+                <div class="demo-feature-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                </div>
+                <div class="demo-feature-text">
+                  <h4>Interaction Logs</h4>
+                  <p>Every call, email, or meeting note is tracked automatically in a single chronologic panel.</p>
+                </div>
+              </div>
+              <div class="demo-feature-item accent">
+                <div class="demo-feature-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                </div>
+                <div class="demo-feature-text">
+                  <h4>Customer Segmentation</h4>
+                  <p>Filter customers based on active policies, underwriting risk profiles, and lifetime premium value.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Policy Administration -->
+          <div class="demo-content-block" id="content-policies">
+            <h3>Policy Administration</h3>
+            <p>Manage product catalogs across Jubilee, Madison, Old Mutual, and CIC without juggling portals.</p>
+            <div class="demo-features-list">
+              <div class="demo-feature-item">
+                <div class="demo-feature-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                </div>
+                <div class="demo-feature-text">
+                  <h4>Multi-Carrier Product Catalog</h4>
+                  <p>Configure limits, deductibles, premiums, and coverages side-by-side in one unified catalog.</p>
+                </div>
+              </div>
+              <div class="demo-feature-item">
+                <div class="demo-feature-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                </div>
+                <div class="demo-feature-text">
+                  <h4>Automated Renewals</h4>
+                  <p>The ERP automatically detects policies expiring in 30 days and sends alerts to agents and clients.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: Claims & Billing -->
+          <div class="demo-content-block" id="content-claims">
+            <h3>Claims & Billing Operations</h3>
+            <p>Accelerate claim resolution cycles and enforce automated, transparent invoicing pipelines.</p>
+            <div class="demo-features-list">
+              <div class="demo-feature-item accent">
+                <div class="demo-feature-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                </div>
+                <div class="demo-feature-text">
+                  <h4>Claims Assessment Workflows</h4>
+                  <p>Structured checklists for claims adjusters with drag-and-drop document uploads and status tracking.</p>
+                </div>
+              </div>
+              <div class="demo-feature-item accent">
+                <div class="demo-feature-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                </div>
+                <div class="demo-feature-text">
+                  <h4>Automated Invoicing & Receipts</h4>
+                  <p>Auto-generate PDF invoices on premium dates. Receive payments, and instantly issue receipts.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FEATURES / VALUE PROP GRID
+       ========================================== -->
+  <section class="section container">
+    <div class="section-title reveal">
+      <span class="badge badge-accent">Core Benefits</span>
+      <h2>Engineered to Grow Your Agency</h2>
+      <p>By eliminating manual tracking, spreadsheets, and carrier portal logins, Kenwell ERP lets you focus on clients and closures.</p>
+    </div>
+
+    <div class="features-grid">
+      <!-- Card 1 -->
+      <div class="feature-card reveal">
+        <div class="feature-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+        </div>
+        <h3>Instant Commission Splitting</h3>
+        <p>Define splits between agents and sub-agents dynamically. The ERP processes calculations as soon as the carrier confirms payment.</p>
+        <a href="#signup" class="feature-card-link">
+          Get Started
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+        </div>
+        <h3>Centralized Claims Vault</h3>
+        <p>Store medical reports, vehicle images, and police abstracts securely within specific claim profiles. Zero document loss.</p>
+        <a href="#signup" class="feature-card-link">
+          Explore Vault
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+        </div>
+        <h3>Smart Expiry Calendar</h3>
+        <p>Visual triggers display policies set to expire in the next 15, 30, or 60 days. Auto-dispatch renewal quotes in one click.</p>
+        <a href="#signup" class="feature-card-link">
+          Activate Alerts
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="feature-card reveal">
+        <div class="feature-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        </div>
+        <h3>Role-Based Security</h3>
+        <p>Maintain separate system interfaces for Admins, Agents, Operation desks, Finance departments, and Policyholders.</p>
+        <a href="#signup" class="feature-card-link">
+          View Roles
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.21 15.89A10 10 0 1 1 8 2.83M22 12A10 10 0 0 0 12 2v10z"></path></svg>
+        </div>
+        <h3>Revenue Analytics</h3>
+        <p>Monitor net premium volumes, target ratios, and outstanding invoice balances in real-time charts.</p>
+        <a href="#signup" class="feature-card-link">
+          Open Reports
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+        </div>
+        <h3>Seamless API Integrations</h3>
+        <p>Connect direct webhooks to carrier pipelines for rapid quotation pullings and underwriting validations.</p>
+        <a href="#signup" class="feature-card-link">
+          Read Docs
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT US SECTION
+       ========================================== -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <!-- Media/Stats (Left) -->
+      <div class="about-media reveal">
+        <div class="about-glow"></div>
+        <div class="about-card">
+          <span class="badge badge-accent">Kenwell Agency</span>
+          <p style="font-size: 1.15rem; font-weight: 500; margin-bottom: 30px; color: white;">
+            "We believe that insurance should be built on trust, but managed with ultimate digital precision."
+          </p>
+          <div class="about-metrics">
+            <div class="metric-item">
+              <h4>15K+</h4>
+              <p>Active Policies</p>
+            </div>
+            <div class="metric-item">
+              <h4>99.8%</h4>
+              <p>Billing Accuracy</p>
+            </div>
+            <div class="metric-item">
+              <h4>35%</h4>
+              <p>Efficiency Boost</p>
+            </div>
+            <div class="metric-item">
+              <h4>4</h4>
+              <p>Top Carrier Links</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text/Info (Right) -->
+      <div class="about-info reveal reveal-delay-1">
+        <span class="badge badge-primary">About Our Agency</span>
+        <h3>Bridging Corporate Trust and Digital Speed</h3>
+        <p>
+          Kenwell Insurance Agency operates as a premier intermediary, representing leading regional underwriting houses like Jubilee, Madison, Old Mutual, and CIC. 
+        </p>
+        <p>
+          Recognizing that legacy agent management is bogged down by manual emails, miscalculated commissions, and slow claims, we built our own proprietary ERP system. By deploying this state-of-the-art software, we offer our sub-agents, partners, and customers an unmatched experience in rapid response and error-free administration.
+        </p>
+        <ul class="about-values">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Transparency First
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Carrier Neutrality
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Automated Settle
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Free Client Portal
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONVERSION SIGN UP FORM
+       ========================================== -->
+  <section class="section cta-section" id="signup">
+    <div class="container">
+      <div class="cta-box reveal">
+        <!-- Text Left -->
+        <div class="cta-text">
+          <h2>Streamline Your Agency Operations Today</h2>
+          <p>Sign up for a free Kenwell Agent account. Get instant access to our ERP portal, list multi-carrier products, and enjoy automated billing. No installation, no setup fees, cancel anytime.</p>
+          
+          <ul class="cta-bullets">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Sign Up for Free &mdash; No Credit Card Required
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Consolidate Jubilee, Madison, Old Mutual, and CIC products
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Unlimited Client CRM records & Policies
+            </li>
+          </ul>
+        </div>
+
+        <!-- Glass Card Form Right -->
+        <div class="signup-card" id="signup-form-container">
+          <h3>Create Free Account</h3>
+          <p>Get instant developer/agent credentials in under 2 minutes.</p>
+          
+          <form id="signup-form">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" class="form-input" placeholder="e.g. John Doe" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email" class="form-label">Work Email</label>
+              <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="agency" class="form-label">Agency Name</label>
+              <input type="text" id="agency" class="form-input" placeholder="e.g. Kenwell Sub-Agent" required>
+            </div>
+
+            <button type="submit" class="btn btn-accent signup-submit">Create My Account</button>
+            <p class="form-privacy">By signing up, you agree to our Terms of Service & Privacy Policy.</p>
+          </form>
+
+          <!-- Form Success state -->
+          <div class="form-success-message" id="form-success">
+            <div class="form-success-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <h4>Registration Successful!</h4>
+            <p>We've sent a temporary login token and access instructions to your email address.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FAQ SECTION
+       ========================================== -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="badge badge-primary">Got Questions?</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Find quick answers about Kenwell Insurance Agency, our carrier support, and our proprietary ERP system.</p>
+      </div>
+
+      <div class="faq-list">
+        <!-- FAQ 1 -->
+        <div class="faq-item reveal">
+          <div class="faq-question">
+            <h3>Is the Kenwell ERP portal really free to use?</h3>
+            <div class="faq-icon-wrapper">
+              <svg class="faq-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Yes, agents and partners can sign up for free. We offer a standard tier with complete access to client records, policy listings, and carrier product comparison tools. Premium enterprise automation integrations carry nominal monthly fees.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item reveal reveal-delay-1">
+          <div class="faq-question">
+            <h3>Which underwriters are currently integrated inside the system?</h3>
+            <div class="faq-icon-wrapper">
+              <svg class="faq-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              We are natively integrated with major carriers including Jubilee, Madison, Old Mutual, and CIC Insurance. You can configure quotes and issue receipts for products across all four underwriters directly inside Kenwell ERP.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item reveal reveal-delay-2">
+          <div class="faq-question">
+            <h3>How does Kenwell ERP calculate agent commissions?</h3>
+            <div class="faq-icon-wrapper">
+              <svg class="faq-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Our system runs a live calculation engine. When a customer pays a premium and the underwriting partner processes it, the ERP references pre-configured commission rules for that policy type and automatically credits the agent's ledger.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item reveal">
+          <div class="faq-question">
+            <h3>How secure is customer data stored in Kenwell ERP?</h3>
+            <div class="faq-icon-wrapper">
+              <svg class="faq-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              We employ military-grade security. All client records and claim files are protected by row-level database permissions (RLS), encrypted at rest using AES-256, and transmitted via secure, TLS-certified pipelines.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      
+      <!-- Col 1 -->
+      <div class="footer-info">
+        <a href="#" class="logo">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M12 8v8"/>
+            <path d="M8 12h8"/>
+          </svg>
+          <span>Kenwell</span>
+        </a>
+        <p class="footer-desc">
+          Kenwell Insurance Agency simplifies insurance administration for underwriters, brokers, and policyholders via proprietary ERP tech.
+        </p>
+      </div>
+
+      <!-- Col 2 -->
+      <div class="footer-links-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#erp">ERP Overview</a></li>
+          <li><a href="#erp">Agent Ledgers</a></li>
+          <li><a href="#erp">Policy Catalogs</a></li>
+          <li><a href="#signup">Free Trial</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3 -->
+      <div class="footer-links-col">
+        <h4>Agency</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#about">Partnerships</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#signup">Contact Support</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4 -->
+      <div class="footer-links-col">
+        <h4>Partners</h4>
+        <ul>
+          <li><a href="https://www.jubileeinsurance.com/" target="_blank" rel="noopener">Jubilee Insurance</a></li>
+          <li><a href="https://madison.co.ke/" target="_blank" rel="noopener">Madison Group</a></li>
+          <li><a href="https://www.oldmutual.co.ke/" target="_blank" rel="noopener">Old Mutual Kenya</a></li>
+          <li><a href="https://cic.co.ke/" target="_blank" rel="noopener">CIC Group</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Kenwell Insurance Agency. All rights reserved. Built with premium ERP tech.</p>
+      
+      <div class="footer-socials">
+        <a href="#" class="footer-social-link" aria-label="Twitter">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
